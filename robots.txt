@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seoduae.github.io/vu88-link-moi/sitemap.xml
